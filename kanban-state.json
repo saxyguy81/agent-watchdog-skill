@@ -1,0 +1,18 @@
+{
+  "task-sam-001": {
+    "lastSeenTimestamp": 1769975950889,
+    "lastAgentResponseTimestamp": 0
+  },
+  "task-sam-004": {
+    "lastSeenTimestamp": 1769973506014,
+    "lastAgentResponseTimestamp": 1769969190000
+  },
+  "task-sam-005": {
+    "lastSeenTimestamp": 1769973506014,
+    "lastAgentResponseTimestamp": 1769967900000
+  },
+  "task-sam-002": {
+    "lastSeenTimestamp": 1769975931622,
+    "lastAgentResponseTimestamp": 0
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "agentId": "your-agent-name",
+  
+  "matrix": {
+    "homeserver": "http://127.0.0.1:8008",
+    "roomId": "!yourRoomId:your-homeserver.local",
+    "agentUserId": "@your-agent:your-homeserver.local",
+    "humanUserId": "@you:your-homeserver.local",
+    "accessToken": "your_agent_matrix_access_token"
+  },
+  
+  "responsiveness": {
+    "enabled": true,
+    "timeoutMs": 30000,
+    "pollIntervalMs": 2000,
+    "wakeMessage": "⚠️ RESPONSIVENESS CHECK: You have an unanswered message. Stop current work and respond immediately."
+  },
+  
+  "subagentDetection": {
+    "enabled": true,
+    "toolCallThreshold": 4,
+    "heavyToolTypes": ["exec", "browser", "read"],
+    "checkIntervalMs": 5000,
+    "alertCooldownMs": 120000
+  },
+  
+  "commitments": {
+    "enabled": false,
+    "model": "aws:anthropic.claude-haiku-4-5-20251001-v1:0",
+    "apiKey": "${ANTHROPIC_API_KEY}",
+    "apiBaseUrl": "https://api.anthropic.com",
+    "checkIntervalMs": 30000,
+    "subagentPollIntervalMs": 60000,
+    "defaultTimeoutMs": 600000,
+    "subagentTimeoutMs": 900000
+  },
+  
+  "kanban": {
+    "enabled": false,
+    "apiUrl": "http://localhost:3500/api/tasks",
+    "pollIntervalMs": 15000,
+    "responseTimeoutMs": 60000,
+    "stateFile": ""
+  }
+}

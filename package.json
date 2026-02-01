@@ -1,0 +1,39 @@
+{
+  "name": "@openclaw/agent-watchdog",
+  "version": "1.0.0",
+  "description": "Agent responsiveness monitoring for OpenClaw - Matrix DMs, Kanban tasks, commitment tracking, subagent work detection",
+  "main": "bin/watchdog.js",
+  "bin": {
+    "agent-watchdog": "./bin/watchdog.js"
+  },
+  "scripts": {
+    "start": "node bin/watchdog.js",
+    "dev": "node bin/watchdog.js --verbose",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": [
+    "openclaw",
+    "agent",
+    "watchdog",
+    "responsiveness",
+    "matrix",
+    "kanban",
+    "monitoring"
+  ],
+  "author": "OpenClaw Community",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "SKILL.md",
+    "README.md",
+    "config.example.json"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/openclaw/agent-watchdog"
+  }
+}
